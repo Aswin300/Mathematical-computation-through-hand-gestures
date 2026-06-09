@@ -47,7 +47,7 @@ Install required packages:
 pip install -r requirements.txt
 🚀 Installation
 1️⃣ Clone Repository
-git clone https://github.com/yourusername/mathematical-computation-through-hand-gestures.git
+git clone https://github.com/Aswin300/Mathematical-computation-through-hand-gestures.git
 2️⃣ Move to Project Directory
 cd mathematical-computation-through-hand-gestures
 3️⃣ Create Virtual Environment
